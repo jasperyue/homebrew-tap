@@ -1,5 +1,20 @@
 # jasperyue Homebrew Tap
 
+## Jin
+
+[Jin](https://github.com/jasperyue/jin) is a lightweight menu bar battery indicator for Apple Silicon Macs running macOS 13 or later.
+
+```sh
+brew install --cask jasperyue/tap/jin
+open -a Jin
+```
+
+If Homebrew asks for trust, review [the cask](Casks/jin.rb), then run `brew trust --cask jasperyue/tap/jin` and retry the installation.
+
+Quit Jin before upgrading with `brew upgrade --cask jasperyue/tap/jin`. To remove it, disable Launch at Login, quit Jin and run `brew uninstall --cask jasperyue/tap/jin`.
+
+Jin is ad-hoc signed and has not been notarized by Apple. [Release notes and downloads](https://github.com/jasperyue/jin/releases/latest).
+
 ## Battery Pie
 
 Requires Apple Silicon and macOS 13 or newer.
