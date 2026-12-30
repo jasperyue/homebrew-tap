@@ -1,6 +1,6 @@
 cask "jin" do
-  version "1.4.0"
-  sha256 "59931791abf11c3278f783d2e6c1b3b351ef9d9c2116d8c78e26721f848b056c"
+  version "1.4.1"
+  sha256 "98f575e6b829f88fa466786ab3c58fffdbf4e074636770fbca12273bf572258b"
 
   url "https://github.com/jasperyue/jin/releases/download/v#{version}/Jin-#{version}-arm64.dmg"
   name "Jin"
